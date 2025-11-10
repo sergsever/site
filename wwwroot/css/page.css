@@ -1,0 +1,38 @@
+.page-header {
+    background-color: antiquewhite;
+    height: 40px;
+    vertical-align: text-top;
+}
+
+.img_header {
+    background-color: antiquewhite;
+    height: 40px;
+}
+
+.header-text{
+height: 40px;
+    vertical-align: top;
+}
+
+.windows{
+    background-color: white;
+    display: block;
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+.linux{
+    background-color: white;
+    display: block;
+    float: right;
+    width: 50%;
+    height: 100%;
+}
+.block_bottom{
+    background-color: antiquewhite;
+    display: block;
+    position: absolute;
+    bottom: 0;
+    height: 40px;
+    width: 100%;
+}

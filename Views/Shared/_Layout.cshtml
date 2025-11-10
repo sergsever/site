@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - site</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/site.styles.css" asp-append-version="true" />
+</head>
+<body>
+        <header class="page-header">
+            <img src="img/me_vs.jpg"> <span class="header-text">Сергей Львов. Ubuntu, ASP.NET Core 8.0, MVC <a href="https://hh.ru/resume/733aba37ff023bfce30039ed1f58426b615150">C#, C++ программист с 1993 года.</a> Хобби: <a href="@Url.Action("Index", "Photo", null, null)">Фото</a></span>
+        </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="block_bottom">
+            <span>email:<a href="mailto:sergeylvov70@gmail.com">sergey.lvov70@gmail.com</a>; telegram: @@ergeylvov70;</span>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Source - https://stackoverflow.com/a/57233917
+# Posted by mchawre
+# Retrieved 2025-11-07, License - CC BY-SA 4.0
+
+---
+kind: Deployment
+apiVersion: apps/v1
+metadata:
+  name: site-dep
+spec:
+  replicas: 1
+  #number of replicas generated
+  selector:
+    #assigns labels to the pods for future selection
+    matchLabels:
+      app: site
+      version: v01
+  template:
+    metadata:
+      labels:
+        app: site
+        version: v01
+    spec:
+      containers:
+      - name: site-container
+        image: docker.io/library/site:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 5000
+
