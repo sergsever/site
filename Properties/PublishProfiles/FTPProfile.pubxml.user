@@ -5,7 +5,7 @@
     <TimeStampOfAssociatedLegacyPublishXmlFile />
     <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAW6O5B+6VJku6UMmChbMtOQAAAAACAAAAAAAQZgAAAAEAACAAAABcA6GBT8B3kt1EDs+nYYYRzO7Dr1f0Fhk8v1Z5yofuTgAAAAAOgAAAAAIAACAAAADZPRdZoQHCl9hdXvtDwuMugB2lLOwPD45J1MjfmdjCqCAAAABQeBE7z7KlWJqR+u8POZub1XgGumCvXdDq3UP7gSZ01kAAAADaI2O7JEug+7CgZ4v6Os2FaOkbdrMGiuhI6G7uqjBhzeof/jC99i5DTm65K3q32ZUoCyaIqJ5L5MmS3WUzT8Hi</EncryptedPassword>
     <_PublishTargetUrl>ftp://vps.sergeylvov.ru/site</_PublishTargetUrl>
-    <History>True|2025-10-16T12:19:40.2203671Z||;True|2025-10-15T12:16:00.3150149+03:00||;True|2025-10-15T08:44:29.8251433+03:00||;True|2025-10-13T09:28:12.2608807+03:00||;True|2025-10-10T11:52:46.6279038+03:00||;True|2025-10-10T09:02:22.9997827+03:00||;</History>
+    <History>True|2026-01-14T07:43:11.9631528Z||;True|2025-10-16T15:19:40.2203671+03:00||;True|2025-10-15T12:16:00.3150149+03:00||;True|2025-10-15T08:44:29.8251433+03:00||;True|2025-10-13T09:28:12.2608807+03:00||;True|2025-10-10T11:52:46.6279038+03:00||;True|2025-10-10T09:02:22.9997827+03:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
@@ -15,6 +15,9 @@
     <File Include="appsettings.json">
       <publishTime>10/14/2025 15:15:36</publishTime>
     </File>
+    <File Include="dockerfile">
+      <publishTime>11/10/2025 09:06:20</publishTime>
+    </File>
     <File Include="runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll">
       <publishTime>08/20/2025 01:12:56</publishTime>
     </File>
@@ -22,22 +25,22 @@
       <publishTime>08/20/2025 01:12:22</publishTime>
     </File>
     <File Include="site.deps.json">
-      <publishTime>10/16/2025 15:19:32</publishTime>
+      <publishTime>01/14/2026 10:42:49</publishTime>
     </File>
     <File Include="site.dll">
-      <publishTime>10/16/2025 15:19:17</publishTime>
+      <publishTime>01/14/2026 10:42:49</publishTime>
     </File>
     <File Include="site.exe">
-      <publishTime>10/16/2025 15:19:17</publishTime>
+      <publishTime>01/14/2026 10:42:49</publishTime>
     </File>
     <File Include="site.pdb">
-      <publishTime>10/16/2025 15:19:17</publishTime>
+      <publishTime>01/14/2026 10:42:49</publishTime>
     </File>
     <File Include="site.runtimeconfig.json">
-      <publishTime>10/15/2025 08:43:54</publishTime>
+      <publishTime>01/14/2026 10:40:49</publishTime>
     </File>
     <File Include="site.staticwebassets.endpoints.json">
-      <publishTime>10/16/2025 15:19:32</publishTime>
+      <publishTime>01/14/2026 10:42:59</publishTime>
     </File>
     <File Include="System.Configuration.ConfigurationManager.dll">
       <publishTime>08/20/2025 01:14:26</publishTime>
@@ -49,13 +52,13 @@
       <publishTime>08/20/2025 01:13:56</publishTime>
     </File>
     <File Include="web.config">
-      <publishTime>10/16/2025 15:19:32</publishTime>
+      <publishTime>01/14/2026 10:43:00</publishTime>
     </File>
     <File Include="wwwroot/css/page.css">
       <publishTime>10/08/2025 12:19:08</publishTime>
     </File>
     <File Include="wwwroot/css/site.css">
-      <publishTime>10/16/2025 15:17:00</publishTime>
+      <publishTime>10/16/2025 16:42:51</publishTime>
     </File>
     <File Include="wwwroot/favicon.ico">
       <publishTime>10/07/2025 15:21:35</publishTime>
@@ -274,7 +277,7 @@
       <publishTime>10/07/2025 15:21:35</publishTime>
     </File>
     <File Include="wwwroot/site.styles.css">
-      <publishTime>10/13/2025 16:33:54</publishTime>
+      <publishTime>01/14/2026 10:40:49</publishTime>
     </File>
   </ItemGroup>
 </Project>

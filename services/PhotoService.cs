@@ -25,14 +25,17 @@ namespace site.services
         {
         }
 
-        public List<string> GetPhotos()
+        public async Task<List<string>> GetPhotos()
         {
             var photos = new List<string>();
-            foreach(var file in Directory.EnumerateFiles(PhotoDir))
-            {
-                photos.Add(Path.GetFileName(file));
-            }
-            return photos;
+			await Task.Run(() =>
+			{
+				foreach (var file in Directory.EnumerateFiles(PhotoDir))
+				{
+					photos.Add(Path.GetFileName(file));
+				}
+			});
+            return await Task.Run(() => photos);
         }
     }
 }

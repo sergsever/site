@@ -10,17 +10,17 @@ namespace site.Controllers
         public PhotoController(PhotoService photoService) {
             this.photoService = photoService;
         }
-        public IActionResult Index()
+        public async Task<IActionResult> IndexAsync()
         {
             PhotosModel model = new PhotosModel();
-            model.Photos = photoService.GetPhotos();
+            model.Photos = await photoService.GetPhotos();
             return View(model);
         }
 
-        public IActionResult Show(string fileName)
+        public async Task<IActionResult> Show(string fileName)
         {
             var model = new ShowModel { FileName = fileName };
-            return View(model);
+            return await Task.Run(() => View(model));
         }
     }
 }
